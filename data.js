@@ -172,11 +172,11 @@ const ATLAS = {
     /* sources = distinct sources by type: lab pages, independent evaluators, second-hand reports */
     agents: [
       {name:'Cursor',figures:1547,compiled:'December 22',mix:[35,21,0],read:'Widest coverage. It records every figure as read directly from the source page.'},
-      {name:'Claude Code',figures:1027,compiled:'December 22',mix:[36,14,16],read:'Most sources, though 16 of the 66 are second-hand reports.'},
+      {name:'Claude Code',figures:1005,compiled:'December 22',mix:[36,14,16],read:'Most sources, though 16 of the 66 are second-hand reports.'},
       {name:'Codex',figures:263,compiled:'November 19',mix:[11,8,0],read:'All 263 figures read directly; marked three values unavailable instead of guessing.'},
       {name:'Grok Bot',figures:261,compiled:'November 2',mix:[5,14,11],read:'153 of 261 figures read directly, up from 23 of 144 in its first pass.'},
       {name:'Antigravity',figures:132,compiled:'November 12',mix:[9,11,4],read:'Fourth revision; 125 of 132 figures read directly. Its first draft held figures no source printed.'}
     ],
-    agentNote:'Share of each agent’s distinct sources that were lab pages, independent evaluators, or second-hand reports, as computed by the Frontier Benchmark Atlas hub on December 22, 2026. Only Cursor and Claude Code have run in December, so only they include the newest models. Across the five compilations, 605 figures appear more than once, and 3 of those have no value in common.'
+    agentNote:'Share of each agent’s distinct sources that were lab pages, independent evaluators, or second-hand reports, as computed by the Frontier Benchmark Atlas hub on December 22, 2026. Only Cursor and Claude Code have run in December, so only they include the newest models; the hub keeps the other three runs in its archive. Across the five compilations, 605 figures appear more than once, and 3 of those have no value in common.'
   }
 };

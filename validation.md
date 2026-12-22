@@ -8,7 +8,7 @@ Prepared in a cloud session / Claude Code (claude-opus-5-6), December 22, 2026.
 
 Vals AI's leaderboard was read in Chrome for all eight models. The lab and Artificial Analysis figures come from the Frontier Benchmark Atlas (Claude Code revision 7), which read each cited page directly; the lab pages were not opened again for this pass. The agent counts and source mix were read from the hub on December 22.
 
-Scripted checks in headless Chromium at 1280 and 375 pixels passed with no page errors: eight model buttons, eight plot rows with a lab and an independent marker each, one highlighted row, eight table rows, five agent bars, challenge 04 with a wrong and a right answer, and no page-level horizontal overflow. Every scoreboard source id resolves. Not run: screen reader, print, or browsers other than Chromium.
+Scripted checks in headless Chromium at 1280 and 375 pixels passed with no page errors: eight model buttons, eight plot rows with a lab and an independent marker each, one highlighted row, eight table rows, five agent bars, challenge 04 with a wrong and a right answer, and no page-level horizontal overflow. Every scoreboard source id resolves. The archived October copy in `archive/2026-10-14/` was opened too: its seven October rows load, and its banner links back to the current site. Not run: screen reader, print, or browsers other than Chromium.
 
 ## October 15, 2026, third pass: station 04, Read the scoreboard
 
