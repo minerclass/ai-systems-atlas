@@ -16,7 +16,7 @@ OUT = ROOT / "sources.md"
 INTRO = (
     "# Source register\n\n"
     "classification: public\n\n"
-    "Checked October 12, 2026; scoreboard figures checked October 14, 2026. A lab's benchmark table is "
+    "Checked October 12, 2026; scoreboard figures checked December 22, 2026. A lab's benchmark table is "
     "a claim about its own model; an independent run is a separate measurement with its own settings. "
     "Selected milestones, not complete histories. Announcements establish "
     "dates and stated positions; explanations are editorial synthesis. Hardware schematics, the machine "
